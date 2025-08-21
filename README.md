@@ -36,8 +36,8 @@
 
 ## 📈 GitHub Stats
 
-![Mohamed Athif’s GitHub stats](https://github-readme-stats.vercel.app/api?username=A-THIF&show_icons=true&theme=radical)
-
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=A-THIF)  
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=A-THIF&layout=compact&hide=html,css)
 ---
 
 ## 📫 Let's Connect!
