@@ -1,11 +1,11 @@
 # 👋 Hi, I'm Mohamed Athif
 
-## 🚀 Mobile App Developer | IoT Enthusiast | Flutter & Python Developer
+## 🚀 Mobile App Developer | IoT Developer 
 
 - 🔭 Currently building mobile apps & IoT projects.
 - 🌱 Learning Kotlin, React Native, and mobile backend development.
 - 👯 Open to collaborations and internships in Mobile Development & IoT.
-- 💬 Ask me about Flutter, Firebase, Python, and hardware interfacing.
+- 💬 Ask me about Flutter, Backend, ML, and hardware interfacing.
 - 📫 Reach me at [nmohamedathif@gmail.com](mailto:nmohamedathif@gmail.com)
 - 🔗 Connect with me on [LinkedIn](https://www.linkedin.com/in/n-mohamed-athif-473096297)
 
